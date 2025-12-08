@@ -1,0 +1,2 @@
+say "j'aime l'argent" , nl , "cacaboudeing"
+say "autre ligne test";
