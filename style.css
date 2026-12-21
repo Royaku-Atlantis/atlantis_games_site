@@ -1,5 +1,24 @@
+ /*-----------------*/
+/* COLOR CONSTANTS */
+
+:root {
+    --dark_old: rgb(25, 29, 65);
+    --blue_old: rgb(39, 63, 90);
+    --cyan_old: rgb(54, 126, 120);
+
+    --dark: #1d2b53;
+    --blue: #014eb2;
+    --cyan: #29adff;
+    --magenta: #ca32e7;
+    --white: #fff1e8;
+}
+
+ /*------------*/
+/* MAIN BLOCS */
+
 body{
-	background-image: url("images/bricks_background.png");
+	/*background-image: url("images/bricks_background.png");*/
+    background-color: var(--blue);
 	background-repeat: repeat;
 	background-position: right top;
 	background-attachment: scroll;
@@ -7,48 +26,80 @@ body{
 }
 header{
     display: flex;
-    text-align: center;
-    background-color: #15002A;
-    border-width: 0;
-	align-items: stretch;
-	justify-content: center;
-	text-align: center;
+    background: radial-gradient(circle, var(--cyan), var(--blue), var(--dark));
+    margin: 0px;
 }
 main{
-    background-color: #120523;
+    background-color: var(--dark);
     border-width: 120px;
-    border: thick double #e695de;
-    border-radius: 5% 5% 5% 5%;
+    border: thick double var(--magenta);
     margin: auto;
     width: 70%;
     padding: 15px;	
 }
-nav a{
+
+ /*-----------------*/
+/* NAVIGATION MENU */
+
+header img {
+    width: 30%;
+    padding: 2% 2%;
+    float: center;
+    transition-duration: 0.1s;
+    box-shadow: black 10% 10% 10%;
+}
+header img:hover {
+    width: 33%;
+    padding: 2% 2%;
+    float: center;
+    transition-duration: 0.1s;
+}
+
+div.pages {
+    align-items: center;
     text-align: center;
-align-items: stretch;
-    justify-content: center;
-    font-style: bold;
-    size: 155;
-    color: rgb(229, 157, 246);
-    background-color: rgb(48, 16, 103); 
-	justify-content: center;
-	margin: auto;
-	border-block-end-color: blue;
-	border-block-left-color: red;
-	border-block-right-color: red;
-	border-block-start-color: white;
-	writing-mode: horizontal-tb;
-	item-align: streached;
-}
-img{
-    block-size: auto;
-}
-form{
-    color: #ffffff    
 }
 
+.externLink {
+    list-style-type: none;
+    justify-content: right;
+    align-items: right;
+    float: right;
+    padding: 1% 1%;
+}
 
-/* texts */
+li a {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+
+  color: var(--cyan);
+  background-color: var(--dark);
+  border: var(--dark);
+  border-style: outset;
+
+  padding: 2px 10px;
+  transition-duration: 0.4s;
+}
+
+/* Change the link and background color on hover */
+li a:hover {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+
+  color: var(--white);
+  background-color: var(--blue);
+  border: var(--blue);
+  border-style: inset;
+
+  padding: 8px 10px;
+  transition-duration: 0.1s;
+}
+
+ /*-----------------------*/
+/* TITLES AND PARAGRAPHS */
+
 h1{
 	text-align: center;
     font-style: bold;
@@ -74,7 +125,11 @@ a:hover{
 	size: 16;
 }
 
-/* object */
+ /*---------*/
+/* OBJECTS */
+
+
+
 main img{
     display: block;
     margin: auto;
@@ -84,13 +139,4 @@ main img{
     border-radius: 15px;
     box-shadow: 0px 3px 12px rgb(0, 0, 0);
     justify-content: center;
-}
-main a img{
-    border: double thick rgb(255, 255, 255);
-}
-
-/* class */
-img.title{
-	item-align: center;
-	margin: auto;
 }
