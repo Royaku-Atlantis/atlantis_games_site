@@ -1,0 +1,9 @@
+
+github url
+https://github.com/Royaku-Atlantis/atlantis_games_site
+
+url previewer
+https://htmlpreview.github.io/?https://raw.githubusercontent.com/Royaku-Atlantis/atlantis_games_site/main/index.html
+
+compressed url :
+https://rb.gy/nndhlg
