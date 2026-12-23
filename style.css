@@ -18,11 +18,15 @@
 html {
   height: 100%;
 }
+.water_background{
+    min-height: 10vh;
+    /*background-color: var(--dark);*/
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(var(--cyan), var(--blue), var(--dark));
+}
 body{
 	/*background-image: url("images/bricks_background.png");*/
-    height: 100px;
-    min-height: 1vh;
-    background-color: linear-gradient(var(--dark), var(--blue), var(--cyan));
 
 	background-repeat: repeat;
 	background-position: right top;
@@ -32,16 +36,25 @@ body{
 
 header{
     display: flex;
+    align-items: center;
+
+    justify-content: space-between;
     background: radial-gradient(farthest-corner at 100% 200%, var(--blue) 40%, var(--cyan) 60%, var(--magenta) 60%, var(--dark), black);
     margin: 0px;
     border-radius: 10px;
+
+    width: 100%;
+    box-sizing: border-box;
 }
+
 main{
+    margin-top: 1vh;
     background-color: var(--dark);
     border-width: 120px;
     border: thick double var(--magenta);
-    margin: auto;
     width: 70%;
+    margin-left: auto;
+    margin-right: auto;
     padding: 15px;	
 }
 
@@ -49,26 +62,33 @@ main{
 /* NAVIGATION MENU */
 
 header img {
-    width: 30%;
-    padding: 2% 2%;
-    float: center;
+    zoom: 0.3;
+    width: 100%;
+    padding: 5% 0px 5% 5%; /* Up - Right - Bottom - Left - ^>v< */
+    float: left;
     transition-duration: 0.1s;
-    box-shadow: black 10% 10% 10%;
 }
 header img:hover {
-    width: 33%;
-    padding: 2% 2%;
-    float: center;
+    zoom: 0.31;
+    width: 100%;
+    padding: 4% 0px 4% 3%;
+    float: left;
     transition-duration: 0.1s;
 }
 
-.externLink {
-    list-style-type: none;
-    justify-content: right;
-    align-items: right;
-    float: right;
+.externLink {  
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    position: static;
+    
+    justify-self: end;
     padding: 1% 1%;
     flex:none;
+    list-style-type: none;
+
+    justify-content: right;
+    align-items: right;
 }
 
 li a {
@@ -86,24 +106,33 @@ li a {
 }
 
 li a:hover {
-  display: block;
+  display:block;
   text-align: center;
   text-decoration: none;
 
   color: var(--white);
   background-color: var(--blue);
   border: var(--blue);
-  border-style: inset;
+  border-style: outset;
 
   padding: 8px 10px;
   transition-duration: 0.2s;
 }
+
+li a:active{
+  display:block;
+  text-align: center;
+  text-decoration: none;
+
+  border-style: inset;
+}
+
 #navbar {
-  position: sticky;
-  top: 0;
+    position: sticky;
+    top: 0;
+    overflow: hidden;
 }
 div.pages{
-    overflow: hidden;
     background: linear-gradient(0deg, var(--dark), var(--blue), var(--dark));
 
     display: flex center;
@@ -129,17 +158,17 @@ a.pages {
 }
 
 a.pages:hover {
-  display: inline-table;
-  text-align: center;
-  text-decoration: none;
-
   color: var(--white);
   background-color: var(--cyan);
   border: var(--cyan);
-  border-style: inset;
+  border-style: outset;
 
   padding: 2px 10px;
   transition-duration: 0.2s;
+}
+
+a.pages:active{
+  border-style: inset;
 }
 
  /*-----------------------*/
